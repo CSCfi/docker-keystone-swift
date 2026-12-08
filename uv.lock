@@ -400,7 +400,7 @@ requires-dist = [
     { name = "keystone", specifier = "==29.1.0" },
     { name = "keystonemiddleware", specifier = "==13.0.2" },
     { name = "python-keystoneclient", specifier = "==6.0.0" },
-    { name = "python-openstackclient", specifier = "==10.6.0" },
+    { name = "python-openstackclient", specifier = "==10.7.0" },
     { name = "python-swiftclient", specifier = "==4.11.0" },
     { name = "requests", specifier = "==2.34.2" },
     { name = "swift", specifier = "==2.38.3" },
@@ -1516,7 +1516,7 @@ wheels = [
 
 [[package]]
 name = "python-openstackclient"
-version = "10.6.0"
+version = "10.7.0"
 source = { registry = "https://artifactory.ci.csc.fi/artifactory/api/pypi/sds-pypi/simple" }
 dependencies = [
     { name = "cliff" },
@@ -1530,9 +1530,9 @@ dependencies = [
     { name = "requests" },
     { name = "stevedore" },
 ]
-sdist = { url = "https://artifactory.ci.csc.fi/artifactory/api/pypi/sds-pypi/packages/packages/77/8f/7db6475d80e19ad8436c9a59c7cc97f369a5e882aa1310f9ac6d13577d94/python_openstackclient-10.6.0.tar.gz", hash = "sha256:abca80ab04e40c3045dcedeff55620b58ceb1a5cdb96f437be79f4add64d11b6" }
+sdist = { url = "https://artifactory.ci.csc.fi/artifactory/api/pypi/sds-pypi/packages/packages/19/29/6710f4a4b62dd96736d5dc1f6e38686aa0681ae5a448865612555357c837/python_openstackclient-10.7.0.tar.gz", hash = "sha256:91e13a6851459921feab9762ddf5dc697cad344f88b36d61a22140a3713e6291" }
 wheels = [
-    { url = "https://artifactory.ci.csc.fi/artifactory/api/pypi/sds-pypi/packages/packages/f1/4c/f07d686c9de4ec934196eee77c8963ae1c3c16a47764c2c8a866c7e5f0dd/python_openstackclient-10.6.0-py3-none-any.whl", hash = "sha256:1b1f321820fb7a9f94f8119cd80827ab2e55da1afbff2eb8eb50f570d65f3d1c" },
+    { url = "https://artifactory.ci.csc.fi/artifactory/api/pypi/sds-pypi/packages/packages/31/6b/5ba243734ab01b145db188f390ab6274cde82c06a2c3a626aaebbe740397/python_openstackclient-10.7.0-py3-none-any.whl", hash = "sha256:8a13d2bf57a99e3bb4501658ddaafb09e0a9438ed73c7255b3ebdc18c399c14d" },
 ]
 
 [[package]]

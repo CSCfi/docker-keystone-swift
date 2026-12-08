@@ -10,7 +10,7 @@ dependencies = [
     "keystonemiddleware==13.0.2",
     "python-swiftclient==4.11.0",
     "python-keystoneclient==6.0.0",
-    "python-openstackclient==10.6.0",
+    "python-openstackclient==10.7.0",
     "gunicorn==27.0.1",
     "requests==2.34.2",
     "Faker==40.63.0"
