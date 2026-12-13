@@ -13,7 +13,7 @@ dependencies = [
     "python-openstackclient==10.7.0",
     "gunicorn==27.0.1",
     "requests==2.34.2",
-    "Faker==40.63.0"
+    "Faker==40.69.0"
 ]
 
 [tool.uv]
