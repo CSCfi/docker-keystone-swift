@@ -11,13 +11,17 @@
 ARG         ARTIFACTORY_SERVER=docker.io
 ARG         ARTIFACTORY_SERVER_GHCR=ghcr.io
 
-FROM        ${ARTIFACTORY_SERVER_GHCR}/astral-sh/uv:0.13.5-python3.14-trixie-slim@sha256:d8e732839dfc4225a1ff698803b478b2223c05636c055d3add41ab9dbec0f315 AS builder
+FROM        ${ARTIFACTORY_SERVER_GHCR}/astral-sh/uv:0.13.5@sha256:32a7bb39b496babbd997b0a39a4d66c126bdaf5661b302bf6f06abda8deca6ff AS uv
+
+FROM        ${ARTIFACTORY_SERVER}/python:3.14.10-slim-trixie@sha256:fa99b65193ea9dbde3fc2367f43d3a2907571ce2a15213a86f0053e1d49d8456 AS builder
 ARG         UV_DEFAULT_INDEX=
 ARG         UV_INDEX_ARTIFACTORY_USERNAME=
 ENV         UV_DEFAULT_INDEX=$UV_DEFAULT_INDEX
 ENV         UV_INDEX_ARTIFACTORY_USERNAME=$UV_INDEX_ARTIFACTORY_USERNAME
 
 ENV         DEBIAN_FRONTEND=noninteractive
+
+COPY        --from=uv /uv /uvx /bin/
 
 ENV         UV_LINK_MODE=copy
 ENV         UV_PYTHON_DOWNLOADS=never
